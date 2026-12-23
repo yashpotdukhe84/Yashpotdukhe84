@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;height=175&amp;color=0:10253F,55:174B59,100:087F8C&amp;text=Yash%20Potdukhe&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=42&amp;desc=Java%20Backend%20Development%20%7C%20AI%20%26%20Data%20Science&amp;descAlignY=68&amp;descSize=15" alt="Yash Potdukhe — Java Backend Development and AI &amp; Data Science"/>
+<img width="100%" src="assets/profile-banner.svg" alt="Yash Potdukhe — Java Backend Development and AI &amp; Data Science"/>
 
 [LinkedIn](https://www.linkedin.com/in/yashpotdukhe25/) &nbsp;·&nbsp; [Repositories](https://github.com/yashpotdukhe84?tab=repositories) &nbsp;·&nbsp; [Live project](https://pocket-yash-expenses.onrender.com/)
 
