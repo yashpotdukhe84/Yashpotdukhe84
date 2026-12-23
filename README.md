@@ -47,6 +47,24 @@ I enjoy building applications with Spring Boot, designing REST APIs, working wit
 
 <br/>
 
+<h2 align="center">🏅 Certifications &amp; Project Milestones</h2>
+
+<div align="center">
+
+![Microsoft Azure AI Fundamentals](https://img.shields.io/badge/Microsoft-Azure_AI_Fundamentals-2563EB?style=flat-square)
+![Google Analytics Certification](https://img.shields.io/badge/Google-Analytics_Certification-9A5300?style=flat-square)
+![Fundamentals of C++ Programming](https://img.shields.io/badge/C%2B%2B-Programming_Fundamentals-7C3AED?style=flat-square)
+
+**Pocket · Personal Expense Tracker** — I built and deployed a Spring Boot app with account-specific budgets and expense histories.
+
+[![Open Pocket on Render](https://img.shields.io/badge/Render-Open_Pocket-047857?style=flat-square)](https://pocket-yash-expenses.onrender.com/)
+[![Pocket source code](https://img.shields.io/badge/GitHub-Source_code-6366F1?style=flat-square&logo=github)](https://github.com/yashpotdukhe84/personal-expense-tracker)
+[![Pocket last commit](https://img.shields.io/github/last-commit/yashpotdukhe84/personal-expense-tracker?style=flat-square&color=0891B2)](https://github.com/yashpotdukhe84/personal-expense-tracker/commits/main/)
+
+</div>
+
+<br/>
+
 <!-- ==================== TECH STACK ==================== -->
 
 <h2 align="center">🛠️ Tech Stack</h2>
