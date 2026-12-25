@@ -2,7 +2,7 @@
 
 <img width="100%" src="assets/profile-banner.svg" alt="Yash Potdukhe — Java Backend Development and AI &amp; Data Science"/>
 
-[Portfolio](https://yashpotdukhe84.github.io/yash-portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/yashpotdukhe25/) &nbsp;·&nbsp; [Repositories](https://github.com/yashpotdukhe84?tab=repositories) &nbsp;·&nbsp; [Live project](https://pocket-yash-expenses.onrender.com/)
+[Portfolio](https://yash-potdukhe-portfolio.onrender.com/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/yashpotdukhe25/) &nbsp;·&nbsp; [Repositories](https://github.com/yashpotdukhe84?tab=repositories) &nbsp;·&nbsp; [Live project](https://pocket-yash-expenses.onrender.com/)
 
 </div>
 
