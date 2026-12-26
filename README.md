@@ -27,11 +27,11 @@ A deployed full-stack application for tracking monthly expenses, setting budgets
 
 | Project | Overview |
 | :--- | :--- |
-| [Banking Management System](https://github.com/yashpotdukhe84/Banking_Management_System) | Account management, transfers and transaction history. `Java` `Spring Boot` `MySQL` |
+| [Ledger Lab — Banking Management System](https://github.com/yashpotdukhe84/Banking_Management_System) | Educational demo with authentication and a fictional-credit ledger; no real money or transfers. `Java` `Spring Boot` `JPA` `H2` |
 | [Classic Business Models](https://github.com/prachiwadkar/SprintActivity-1-grp8) | Product management module with search, pagination and category listings. `Spring Boot` `JPA` `Thymeleaf` |
 | [Smart Home AI](https://domestic-violence-detection.vercel.app/dashboard) | AI-powered safety prototype exploring speech and text analysis. `Python` `React` `NLP` |
 | [Vehicle Counting System](https://github.com/yashpotdukhe84?tab=repositories&q=vehicle) | Computer vision for traffic analysis. `Python` `OpenCV` |
-| [IPL Score Prediction](https://github.com/yashpotdukhe84?tab=repositories&q=IPL) | Machine learning project using historical cricket data. `Python` `TensorFlow` |
+| [IPL Score Predictor (fork)](https://github.com/yashpotdukhe84/IPLScorePredictor) | Fork of the upstream Streamlit regression project using historical cricket data. `Python` `Streamlit` |
 | [Currency Rate Notifier](https://github.com/yashpotdukhe84?tab=repositories&q=currency) | API-based exchange rate monitoring. `JavaScript` `HTML` `CSS` |
 
 ## Technical skills
